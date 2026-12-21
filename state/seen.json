@@ -38,14 +38,13 @@
     }
   ],
   "marcos": {
-    "google_flights": "2026-12-20T23:28:26.597616+00:00"
+    "google_flights": "2026-12-21T02:39:01.122550+00:00"
   },
   "seen": {
     "gf:GRU-AMS-15-Europa dezembro 2026 a janeiro 2027:5042": "2026-12-04T05:55:42.594047+00:00",
     "gf:GRU-AMS-15-Europa dezembro 2026 a janeiro 2027:5449": "2026-11-29T07:15:29.324455+00:00",
     "gf:GRU-AMS-15-Europa dezembro 2026 a janeiro 2027:5459": "2026-11-26T05:30:11.982295+00:00",
     "gf:GRU-AMS-15-Europa dezembro 2026 a janeiro 2027:5467": "2026-11-25T23:38:11.094219+00:00",
-    "gf:GRU-AMS-15-Europa dezembro 2026 a janeiro 2027:5675": "2026-11-21T00:00:11.295244+00:00",
     "gf:GRU-ASU--Vizinhos baratos (so ida):757": "2026-12-11T21:56:41.140694+00:00",
     "gf:GRU-BCN-15-Europa dezembro 2026 a janeiro 2027:4410": "2026-11-29T00:01:10.230837+00:00",
     "gf:GRU-BCN-15-Europa dezembro 2026 a janeiro 2027:4470": "2026-11-22T01:20:10.999403+00:00",
@@ -93,25 +92,11 @@
     "gf:GRU-MXP-15-Europa dezembro 2026 a janeiro 2027:4436": "2026-12-06T20:26:05.030319+00:00",
     "gf:GRU-MXP-15-Europa dezembro 2026 a janeiro 2027:4833": "2026-11-27T09:04:35.012017+00:00",
     "gf:GRU-MXP-15-Europa dezembro 2026 a janeiro 2027:4910": "2026-11-24T00:23:09.916262+00:00",
-    "gf:GRU-MXP-15-Europa dezembro 2026 a janeiro 2027:4921": "2026-11-21T00:00:11.295108+00:00",
     "gf:GRU-OPO-15-Europa dezembro 2026 a janeiro 2027:5440": "2026-12-13T19:30:52.344793+00:00",
     "gf:GRU-ZRH-15-Europa dezembro 2026 a janeiro 2027:5203": "2026-12-01T07:18:58.147836+00:00",
     "gf:GRU-ZRH-15-Europa dezembro 2026 a janeiro 2027:5214": "2026-11-28T18:30:08.646305+00:00",
     "gf:GRU-ZRH-15-Europa dezembro 2026 a janeiro 2027:5320": "2026-11-26T05:30:11.982264+00:00",
     "gf:GRU-ZRH-15-Europa dezembro 2026 a janeiro 2027:5327": "2026-11-21T21:08:46.997443+00:00",
-    "gf:GRU-ZRH-15-Europa dezembro 2026 a janeiro 2027:5510": "2026-11-21T00:00:11.295199+00:00",
-    "https://t.me/canalpontospravoar/29298": "2026-11-20T23:58:12.595428+00:00",
-    "https://t.me/canalpontospravoar/29299": "2026-11-20T23:58:12.595442+00:00",
-    "https://t.me/canalpontospravoar/29300": "2026-11-20T23:58:12.595448+00:00",
-    "https://t.me/canalpontospravoar/29301": "2026-11-20T23:58:12.595394+00:00",
-    "https://t.me/canalpontospravoar/29302": "2026-11-20T23:58:12.595408+00:00",
-    "https://t.me/canalpontospravoar/29303": "2026-11-20T23:58:12.595410+00:00",
-    "https://t.me/canalpontospravoar/29304": "2026-11-20T23:58:12.595451+00:00",
-    "https://t.me/canalpontospravoar/29305": "2026-11-20T23:58:12.595413+00:00",
-    "https://t.me/canalpontospravoar/29306": "2026-11-20T23:58:12.595457+00:00",
-    "https://t.me/canalpontospravoar/29307": "2026-11-20T23:58:12.595414+00:00",
-    "https://t.me/canalpontospravoar/29308": "2026-11-20T23:58:12.595416+00:00",
-    "https://t.me/canalpontospravoar/29309": "2026-11-20T23:58:12.595462+00:00",
     "https://t.me/canalpontospravoar/29310": "2026-11-21T15:18:13.587146+00:00",
     "https://t.me/canalpontospravoar/29311": "2026-11-21T15:18:13.587162+00:00",
     "https://t.me/canalpontospravoar/29313": "2026-11-21T15:18:13.587172+00:00",
@@ -674,26 +659,6 @@
     "https://t.me/canalpontospravoar/29949": "2026-12-20T20:00:50.489117+00:00",
     "https://t.me/canalpontospravoar/29950": "2026-12-20T23:27:25.211018+00:00",
     "https://t.me/canalpontospravoar/29951": "2026-12-20T23:27:25.211037+00:00",
-    "https://t.me/melhores_cartoes/19451": "2026-11-20T23:58:34.040799+00:00",
-    "https://t.me/melhores_cartoes/19452": "2026-11-20T23:58:34.040815+00:00",
-    "https://t.me/melhores_cartoes/19453": "2026-11-20T23:58:34.040818+00:00",
-    "https://t.me/melhores_cartoes/19454": "2026-11-20T23:58:34.040820+00:00",
-    "https://t.me/melhores_cartoes/19455": "2026-11-20T23:58:34.040822+00:00",
-    "https://t.me/melhores_cartoes/19456": "2026-11-20T23:58:34.040861+00:00",
-    "https://t.me/melhores_cartoes/19457": "2026-11-20T23:58:34.040825+00:00",
-    "https://t.me/melhores_cartoes/19458": "2026-11-20T23:58:34.040882+00:00",
-    "https://t.me/melhores_cartoes/19459": "2026-11-20T23:58:34.040827+00:00",
-    "https://t.me/melhores_cartoes/19460": "2026-11-20T23:58:34.040828+00:00",
-    "https://t.me/melhores_cartoes/19461": "2026-11-20T23:58:34.040830+00:00",
-    "https://t.me/melhores_cartoes/19462": "2026-11-20T23:58:34.040832+00:00",
-    "https://t.me/melhores_cartoes/19463": "2026-11-20T23:58:34.040833+00:00",
-    "https://t.me/melhores_cartoes/19464": "2026-11-20T23:58:34.040835+00:00",
-    "https://t.me/melhores_cartoes/19465": "2026-11-20T23:58:34.514187+00:00",
-    "https://t.me/melhores_cartoes/19466": "2026-11-20T23:58:34.040837+00:00",
-    "https://t.me/melhores_cartoes/19467": "2026-11-20T23:58:34.040839+00:00",
-    "https://t.me/melhores_cartoes/19468": "2026-11-20T23:58:34.040841+00:00",
-    "https://t.me/melhores_cartoes/19469": "2026-11-20T23:58:34.040843+00:00",
-    "https://t.me/melhores_cartoes/19470": "2026-11-20T23:58:34.040845+00:00",
     "https://t.me/melhores_cartoes/19471": "2026-11-21T15:18:20.362903+00:00",
     "https://t.me/melhores_cartoes/19472": "2026-11-21T15:18:20.362920+00:00",
     "https://t.me/melhores_cartoes/19473": "2026-11-21T15:18:20.362922+00:00",
@@ -1238,10 +1203,6 @@
     "https://t.me/melhores_cartoes/20191": "2026-12-20T16:05:42.572720+00:00",
     "https://t.me/melhores_cartoes/20192": "2026-12-20T16:05:42.572736+00:00",
     "https://t.me/melhores_cartoes/20193": "2026-12-20T16:05:42.572746+00:00",
-    "https://t.me/melhoresdestinos/20285": "2026-11-20T23:57:50.486701+00:00",
-    "https://t.me/melhoresdestinos/20286": "2026-11-20T23:57:50.486674+00:00",
-    "https://t.me/melhoresdestinos/20287": "2026-11-20T23:57:50.486691+00:00",
-    "https://t.me/melhoresdestinos/20288": "2026-11-20T23:57:50.486731+00:00",
     "https://t.me/melhoresdestinos/20289": "2026-11-21T15:17:59.298327+00:00",
     "https://t.me/melhoresdestinos/20290": "2026-11-21T15:17:59.762542+00:00",
     "https://t.me/melhoresdestinos/20291": "2026-11-21T15:18:00.297855+00:00",
@@ -1684,15 +1645,6 @@
     "https://t.me/melhoresdestinos/20772": "2026-12-19T13:09:25.508850+00:00",
     "https://t.me/melhoresdestinos/20773": "2026-12-19T21:11:41.638845+00:00",
     "https://t.me/melhoresdestinos/20774": "2026-12-20T23:27:21.906538+00:00",
-    "https://t.me/passageirodeprimeira/29680": "2026-11-20T23:58:00.245515+00:00",
-    "https://t.me/passageirodeprimeira/29681": "2026-11-20T23:58:00.245534+00:00",
-    "https://t.me/passageirodeprimeira/29682": "2026-11-20T23:58:00.245571+00:00",
-    "https://t.me/passageirodeprimeira/29683": "2026-11-20T23:58:00.245537+00:00",
-    "https://t.me/passageirodeprimeira/29684": "2026-11-20T23:58:00.245592+00:00",
-    "https://t.me/passageirodeprimeira/29685": "2026-11-20T23:58:00.245553+00:00",
-    "https://t.me/passageirodeprimeira/29686": "2026-11-20T23:58:00.245555+00:00",
-    "https://t.me/passageirodeprimeira/29687": "2026-11-20T23:58:00.245557+00:00",
-    "https://t.me/passageirodeprimeira/29688": "2026-11-20T23:58:00.245559+00:00",
     "https://t.me/passageirodeprimeira/29689": "2026-11-21T15:18:06.139742+00:00",
     "https://t.me/passageirodeprimeira/29690": "2026-11-21T15:18:06.139773+00:00",
     "https://t.me/passageirodeprimeira/29691": "2026-11-21T15:18:06.139789+00:00",
@@ -37945,6 +37897,10 @@
       [
         "2026-12-10T11:32:59.944143+00:00",
         6437
+      ],
+      [
+        "2026-12-21T02:38:15.012506+00:00",
+        5847
       ]
     ],
     "GRU-DUB-2026-11": [
@@ -64903,6 +64859,10 @@
       [
         "2026-12-20T20:01:01.744472+00:00",
         6171
+      ],
+      [
+        "2026-12-21T02:38:47.459802+00:00",
+        8676
       ]
     ],
     "GRU-LHR-2027-02": [
